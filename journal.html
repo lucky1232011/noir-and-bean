@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Journal — NOIR &amp; BEAN</title>
+  <meta name="description" content="Essays and field notes from the NOIR &amp; BEAN roastery on coffee origin, espresso extraction, slow cold brew, and intentional morning rituals.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-logo" aria-label="NOIR &amp; BEAN Home">
+        <span>NOIR</span><span class="amp">&amp;</span><span>BEAN</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="menu.html" class="nav-link">Menu</a></li>
+          <li><a href="quiz.html" class="nav-link">Find Your Brew</a></li>
+          <li><a href="story.html" class="nav-link">Our Story</a></li>
+          <li><a href="visit.html" class="nav-link">Visit Us</a></li>
+          <li><a href="journal.html" class="nav-link" aria-current="page">Journal</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation menu">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <div id="mobile-nav" class="mobile-nav" data-mobile-nav aria-hidden="true">
+    <ul class="mobile-nav-list">
+      <li><a href="index.html">Home <span class="idx">01</span></a></li>
+      <li><a href="menu.html">Menu <span class="idx">02</span></a></li>
+      <li><a href="quiz.html">Find Your Brew <span class="idx">03</span></a></li>
+      <li><a href="story.html">Our Story <span class="idx">04</span></a></li>
+      <li><a href="visit.html">Visit Us <span class="idx">05</span></a></li>
+      <li><a href="journal.html" aria-current="page">Journal <span class="idx">06</span></a></li>
+    </ul>
+    <div class="mobile-nav-meta">
+      <p>No. 42, 12th Main Road, Indiranagar · Bengaluru</p>
+      <p>Mon–Fri 7:30 AM – 8:30 PM · Demo Portfolio Concept</p>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="page-hero surface-cream">
+      <div class="container">
+        <div class="page-hero-grid">
+          <div>
+            <span class="eyebrow">Roastery Notes &amp; Essays</span>
+            <h1 class="display-xl page-hero-title">The Journal</h1>
+          </div>
+          <div class="page-hero-aside">
+            <p class="body-copy">
+              Quiet reading on estate harvests, espresso dial-in, cold-brew chemistry, and the small habits
+              that turn an ordinary morning cup into a grounding ritual.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="filter-bar" aria-label="Journal categories">
+      <div class="container">
+        <div class="filter-scroll" role="tablist">
+          <button type="button" class="filter-tab active" role="tab" aria-selected="true" data-journal-filter="All">All Essays</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-journal-filter="Sourcing">Sourcing</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-journal-filter="Brewing">Brewing</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-journal-filter="Cold Craft">Cold Craft</button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-journal-filter="Ritual">Ritual</button>
+        </div>
+      </div>
+    </nav>
+
+    <section class="section surface-cream">
+      <div class="container">
+        <div id="journal-featured-root"></div>
+        <div id="journal-grid-root" class="journal-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo" style="color:var(--cream);">
+            <span>NOIR</span><span class="amp">&amp;</span><span>BEAN</span>
+          </a>
+          <p class="footer-tagline">A good cup changes the pace.</p>
+          <p class="footer-note">
+            Fictional specialty coffee house &amp; roastery concept crafted as a freelance web development portfolio demonstration.
+          </p>
+          <div class="social-row" aria-label="Social media demo links">
+            <a href="visit.html">Instagram</a>
+            <a href="journal.html">Notes</a>
+            <a href="story.html">Roastery</a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="quiz.html">Find Your Brew</a></li>
+            <li><a href="story.html">Our Story</a></li>
+            <li><a href="visit.html">Visit Us</a></li>
+            <li><a href="journal.html">Journal</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Hours</h3>
+          <ul class="footer-contact-list">
+            <li>Mon – Fri: 7:30 AM – 8:30 PM</li>
+            <li>Saturday: 8:00 AM – 9:30 PM</li>
+            <li>Sunday: 8:30 AM – 8:00 PM</li>
+            <li style="margin-top:0.5rem; color:#d49477; font-size:0.78rem; letter-spacing:0.12em; text-transform:uppercase;">Daily bakes from 7:30 AM</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Find Us (Demo)</h3>
+          <ul class="footer-contact-list">
+            <li>No. 42, 12th Main Road, HAL 2nd Stage</li>
+            <li>Indiranagar, Bengaluru 560038</li>
+            <li>hello@noirandbean.example</li>
+            <li>+91 80 4000 0192</li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-wordmark" aria-hidden="true">NOIR &amp; BEAN</p>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> NOIR &amp; BEAN — Portfolio Concept Demonstration.</span>
+        <span>All contact details &amp; addresses are fictional.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/journal.js"></script>
+</body>
+</html>
