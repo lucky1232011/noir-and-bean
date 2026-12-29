@@ -1,5 +1,7 @@
 # NOIR & BEAN
 
+**[→ View Live Website](https://lucky1232011.github.io/noir-and-bean/)** · [Menu](https://lucky1232011.github.io/noir-and-bean/menu.html) · [Coffee Finder Quiz](https://lucky1232011.github.io/noir-and-bean/quiz.html) · [Our Story](https://lucky1232011.github.io/noir-and-bean/story.html) · [Visit Us](https://lucky1232011.github.io/noir-and-bean/visit.html) · [Journal](https://lucky1232011.github.io/noir-and-bean/journal.html)
+
 Independent specialty coffee shop and small-batch roastery — a six-page portfolio demonstration built with semantic HTML, custom CSS, and vanilla JavaScript.
 
 ## Project Structure
